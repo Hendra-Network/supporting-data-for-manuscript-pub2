@@ -1,0 +1,7 @@
+requirement,valid_expert_ratings_n,score_1,score_2,score_3,score_4,relevant_ratings_3_or_4,i_cvi
+R1,7,0,0,0,7,7,1.0
+R2,7,0,0,0,7,7,1.0
+R3,7,0,0,0,7,7,1.0
+R4,7,0,0,2,5,7,1.0
+R5,7,0,0,0,7,7,1.0
+R6,7,0,0,0,7,7,1.0

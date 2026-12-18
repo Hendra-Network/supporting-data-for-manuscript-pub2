@@ -1,0 +1,6 @@
+assessment_layer,participant_group,unique_participants,rating_records,criterion_scores,open_ended_comments,unit_of_analysis_note
+Expert Content Validation,Experts,7,42,42,42,Relevance criterion only for CVI
+Practitioner Assessment,Practitioners,9,54,216,54,Four criteria; N=9 per requirement–criterion
+User Review,Students,4,24,96,24,Four criteria; analyzed separately from alumni
+User Review,Alumni,4,24,96,24,Four criteria; analyzed separately from students
+User Review,Students + alumni,8,48,192,48,Combined count only; group results are not pooled
