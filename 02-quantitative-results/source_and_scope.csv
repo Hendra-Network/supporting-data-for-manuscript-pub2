@@ -1,7 +1,0 @@
-﻿artifact,source_document,source_document_type,source_location,content,repository_reference
-Student descriptive statistics,Student Survey Statistical Output,SPSS Statistical Output,Pages 1–5 and 11–13,Descriptive statistics for the eight competency domains measured in the student questionnaire.,competency_descriptives.csv
-Student reliability,Student Survey Statistical Output,SPSS Statistical Output,Page 24,Whole-instrument reliability: 23 items; valid N = 281; excluded cases = 0; Cronbach's alpha = 0.879.,instrument_reliability.csv
-Alumni descriptive statistics,Alumni Survey Statistical Output,SPSS Statistical Output,Pages 39–41,Descriptive statistics for the five competency domains measured in the alumni questionnaire.,competency_descriptives.csv
-Alumni reliability,Alumni Survey Statistical Output,SPSS Statistical Output,Pages 9–10,Whole-instrument reliability: 11 items; valid N = 111; excluded cases = 0; Cronbach's alpha = 0.924.,instrument_reliability.csv
-Manuscript Table 1,Current Manuscript,Manuscript,Pages 6–7,"Respondent counts and proportions, survey period, questionnaire coverage, and whole-instrument reliability.",sample_summary.csv; instrument_coverage.csv; instrument_reliability.csv
-Manuscript Table 2,Current Manuscript,Manuscript,Page 10,"Median, first quartile (Q1), third quartile (Q3), and interquartile range (IQR) by competency domain.",competency_descriptives.csv
