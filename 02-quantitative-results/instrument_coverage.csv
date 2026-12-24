@@ -1,0 +1,10 @@
+competency_domain,student_item_count,student_item_codes,alumni_item_count,alumni_item_codes,alumni_measurement_status
+Critical Thinking,4,BK1-BK4,2.0,BK1-BK2,Measured
+Communication,3,Kom1-Kom3,3.0,Kom1-Kom3,Measured
+Collaboration,3,Kol1-Kol3,,,Not measured (NM)
+Creativity,3,Kre1-Kre3,3.0,Kre1-Kre3,Measured
+Digital Literacy,3,LT1-LT3,1.0,LT1,Measured
+Career Self-Reliance,4,KKm1-KKm4,2.0,KKm1-KKm2,Measured
+Cross-Cultural Understanding,1,PLB1,,,Not measured (NM)
+Work Ethics and Attitude,2,EKS1-EKS2,,,Not measured (NM)
+TOTAL,23,,11.0,,

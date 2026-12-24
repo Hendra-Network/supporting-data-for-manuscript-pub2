@@ -1,0 +1,9 @@
+competency_domain,students_n,students_median,students_q1,students_q3,students_iqr,alumni_n,alumni_median,alumni_q1,alumni_q3,alumni_iqr,alumni_status
+Critical Thinking,281,4.0,3.75,4.5,0.75,111.0,4.0,4.0,5.0,1.0,Measured
+Communication,281,3.33,3.0,4.0,1.0,111.0,4.0,4.0,5.0,1.0,Measured
+Collaboration,281,4.67,4.0,5.0,1.0,,,,,,Not measured (NM)
+Creativity,281,4.0,3.67,4.33,0.67,111.0,4.0,3.67,4.67,1.0,Measured
+Digital Literacy,281,3.67,3.33,4.0,0.67,111.0,5.0,4.0,5.0,1.0,Measured
+Career Self-Reliance,281,3.75,3.5,4.25,0.75,111.0,4.5,4.0,5.0,1.0,Measured
+Cross-Cultural Understanding,281,2.0,2.0,3.0,1.0,,,,,,Not measured (NM)
+Work Ethics and Attitude,281,3.0,3.0,3.5,0.5,,,,,,Not measured (NM)
