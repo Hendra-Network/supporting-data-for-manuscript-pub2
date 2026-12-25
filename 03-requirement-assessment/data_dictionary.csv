@@ -1,9 +1,0 @@
-file,unit_of_analysis,description
-expert_content_validity.csv,One row per proposed requirement R1–R6,"Expert relevance ratings, score distribution and I-CVI; only seven experts included."
-practitioner_requirement_assessment.csv,One row per requirement × criterion,Descriptive statistics from nine practitioner ratings per cell.
-practitioner_overall_by_criterion.csv,One row per assessment criterion,Descriptive summaries of 54 repeated requirement-level rating records per criterion; not 54 independent people.
-practitioner_comment_theme_frequencies.csv,One row per descriptive code,Multi-label coded occurrences across 54 practitioner comments; counts can exceed comment count.
-user_requirement_assessment.csv,One row per group × requirement × criterion,Descriptive statistics from four respondents per cell; students and alumni remain separate.
-user_overall_by_group_criterion.csv,One row per group × criterion,Descriptive summaries of 24 repeated rating records per criterion within each group; not 24 independent people.
-user_comment_theme_frequencies.csv,One row per descriptive code,"Multi-label coded occurrences across 48 user comments, split into student and alumni counts."
-assessment_coverage.csv,One row per assessment group,"Counts of participants, repeated rating records, criterion scores, and comments."
