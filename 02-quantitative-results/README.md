@@ -1,13 +1,3 @@
-# Copyright and Usage Notice
-
-The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
-
-Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
-
-Third-party materials remain subject to their respective rights and licensing conditions.
-
-See the repository's root README.md for the complete usage restrictions.
-
 # Quantitative Survey Results
 
 ## Purpose
@@ -53,3 +43,13 @@ The folder contains aggregate statistics and questionnaire-structure summaries. 
 The CSV files are curated aggregate extracts transcribed from the identified SPSS statistical outputs and organized with reference to the corresponding tables and descriptions in the current manuscript. `source_and_scope.csv` records the source document, document type, source location, content, and corresponding repository file for each extract.
 
 These files support inspection of the reported aggregate results. They are not respondent-level data and are not intended to serve as a replacement for the original survey dataset. No new statistical analysis is represented as having been performed in preparing this repository folder.
+
+## Copyright and Usage Notice
+
+The materials in this folder are subject to the repository's **All Rights Reserved** policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
+
+Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
+
+Third-party materials remain subject to their respective rights and licensing conditions.
+
+See the repository's root `README.md` for the complete usage restrictions.
