@@ -1,5 +1,3 @@
-# Folder 04 – Requirement Traceability
-
 ## Overview
 
 This folder contains the curated outputs documenting the traceability between the research evidence, analytical interpretations, identified information needs, and the six proposed information requirements (R1–R6).
