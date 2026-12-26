@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this repository, please cite it using the metadata below and cite the associated manuscript when discussing the study's methods or findings."
+title: "Supporting Research Materials for An Evidence-Traceability Approach to Deriving Competency Information Requirements for Higher Education–Industry Alignment"
+type: dataset
+date-released: "2026-12-26"
+url: "https://github.com/Hendra-Network/supporting-data-for-manuscript-pub2"
+abstract: >-
+  Curated supporting materials for a study deriving six proposed competency
+  information requirements for higher education–industry alignment. The
+  repository includes research instruments, aggregate quantitative results,
+  requirement-assessment outputs, evidence-traceability materials, and
+  supporting research documentation.
+keywords:
+  - evidence traceability
+  - competency information requirements
+  - higher education–industry alignment
+  - research instruments
+  - requirement assessment
+  - information systems
