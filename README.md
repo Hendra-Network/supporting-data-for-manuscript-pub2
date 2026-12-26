@@ -18,8 +18,8 @@ This repository supplements the manuscript with selected research instruments, a
 |---|---|
 | `01-research-instruments/` | Student and alumni questionnaires, competency definitions and codebook, and interview guides in English and their original Indonesian versions. |
 | `02-quantitative-results/` | Curated aggregate quantitative outputs, including sample summaries, instrument coverage, reliability, competency descriptives, and data-validation notes. |
-| `03-requirement/` | Materials documenting assessment of the six proposed information requirements (R1–R6) by experts, practitioners, and prospective users. |
-| `04-requirement/` | Evidence-traceability matrix and structured files linking research evidence and analytical interpretations to information needs and proposed information requirements. |
+| `03-requirement-assessment/` | Materials documenting assessment of the six proposed information requirements (R1–R6) by experts, practitioners, and prospective users. |
+| `04-requirement-traceability/` | Evidence-traceability matrix and structured files linking research evidence and analytical interpretations to information needs and proposed information requirements. |
 | `05-documentation/` | Supporting research documentation, including analysis notes, data-interpretation guidance, research decisions, limitations, and release notes. |
 
 Consult each folder's README and documentation for file-level descriptions and handling notes.
