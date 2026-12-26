@@ -1,13 +1,3 @@
-# Copyright and Usage Notice
-
-The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
-
-Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
-
-Third-party materials remain subject to their respective rights and licensing conditions.
-
-See the repository's root README.md for the complete usage restrictions.
-
 # Research Instruments
 
 This directory contains the questionnaires, item-level codebook, competency definitions, and semi-structured interview guides used in the study. The files document the instruments; they do not include participant-level responses, interview transcripts, or recordings.
@@ -46,3 +36,13 @@ The seven English interview guides are retained as the translations previously p
 ## Data protection and reuse
 
 This directory contains instrument documentation only. Individual-level survey responses, raw interview transcripts or recordings, direct identifiers, consent forms, and institutional permission letters should not be added to a public repository unless the relevant permissions, consent conditions, and privacy requirements explicitly allow disclosure. The availability of an instrument in this repository does not by itself grant permission to reproduce, adapt, or redistribute it.
+
+## Copyright and Usage Notice
+
+The materials in this folder are subject to the repository's **All Rights Reserved** policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
+
+Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
+
+Third-party materials remain subject to their respective rights and licensing conditions.
+
+See the repository's root `README.md` for the complete usage restrictions.
