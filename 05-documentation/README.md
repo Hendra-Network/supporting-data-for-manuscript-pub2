@@ -42,10 +42,10 @@ Public documentation is maintained in English. The eight competency domains are 
 
 ## Copyright and Usage Notice
 
-The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
+The materials in this folder are subject to the repository's **All Rights Reserved** policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
 
 Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
 
 Third-party materials remain subject to their respective rights and licensing conditions.
 
-See the repository's root README.md for the complete usage restrictions.
+See the repository's root `README.md` for the complete usage restrictions.
