@@ -1,13 +1,3 @@
-# Copyright and Usage Notice
-
-The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
-
-Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
-
-Third-party materials remain subject to their respective rights and licensing conditions.
-
-See the repository's root README.md for the complete usage restrictions.
-
 # Research Documentation
 
 This directory provides cross-cutting documentation for understanding the research materials, interpreting the released data, and reviewing the methodological decisions that shape the study's findings.
@@ -49,3 +39,13 @@ The study develops an evidence-traceability approach for deriving six proposed i
 ## Language and terminology
 
 Public documentation is maintained in English. The eight competency domains are Critical Thinking, Communication, Collaboration, Creativity, Digital Literacy, Career Self-Reliance, Cross-Cultural Understanding, and Work Ethics and Attitude. Historical source-language instruments and original variable identifiers may be retained where needed for traceability.
+
+## Copyright and Usage Notice
+
+The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
+
+Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
+
+Third-party materials remain subject to their respective rights and licensing conditions.
+
+See the repository's root README.md for the complete usage restrictions.
