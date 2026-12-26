@@ -1,13 +1,3 @@
-# Copyright and Usage Notice
-
-The materials in this folder are subject to the repository's All Rights Reserved policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
-
-Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
-
-Third-party materials remain subject to their respective rights and licensing conditions.
-
-See the repository's root README.md for the complete usage restrictions.
-
 # Multi-stakeholder Assessment Results for R1–R6
 
 This directory provides aggregate research outputs documenting the assessment of six proposed information requirements (R1–R6) for higher education–industry alignment. The assessment brings together three complementary perspectives: expert content validation, practitioner assessment, and prospective-user review.
@@ -64,3 +54,13 @@ This public package contains aggregate summaries and descriptive code frequencie
 ## Data format
 
 CSV files use UTF-8 encoding, comma delimiters, and decimal points. Numeric statistics retain full precision; round to two decimal places when reproducing manuscript tables. Standard deviations are sample standard deviations (denominator N−1).
+
+## Copyright and Usage Notice
+
+The materials in this folder are subject to the repository's **All Rights Reserved** policy. Public access is provided for reading, scholarly review, and limited academic citation in accordance with applicable copyright law.
+
+Reproduction, redistribution, reuse, translation, modification, adaptation, or commercial use requires prior written permission from the relevant copyright holder, unless otherwise permitted by applicable law.
+
+Third-party materials remain subject to their respective rights and licensing conditions.
+
+See the repository's root `README.md` for the complete usage restrictions.
